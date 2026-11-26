@@ -1,0 +1,6 @@
+@Tienda_Tecnologia_HostAddress = http://localhost:5232
+
+GET {{Tienda_Tecnologia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
